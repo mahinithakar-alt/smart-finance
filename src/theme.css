@@ -1,0 +1,73 @@
+/* ============================================
+   DESIGN TOKENS — DARK THEME (DEFAULT)
+   ============================================ */
+:root {
+  --bg-primary: #0A0B1E;
+  --bg-secondary: #111229;
+  --bg-card: rgba(255, 255, 255, 0.04);
+  --bg-card-hover: rgba(255, 255, 255, 0.07);
+  --bg-input: rgba(255, 255, 255, 0.06);
+  --bg-sidebar: #0D0E22;
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-focus: rgba(108, 99, 255, 0.6);
+
+  --text-primary: #F0F0FF;
+  --text-secondary: #8B8DB0;
+  --text-muted: #555680;
+
+  --purple: #6C63FF;
+  --purple-light: #8B85FF;
+  --purple-dark: #4A42CC;
+  --teal: #00D4AA;
+  --teal-dark: #00A882;
+  --rose: #FF6B9D;
+  --amber: #FFB547;
+  --blue: #4FC3F7;
+  --green: #69F0AE;
+  --red: #FF5252;
+
+  --gradient-purple: linear-gradient(135deg, #6C63FF, #8B85FF);
+  --gradient-teal: linear-gradient(135deg, #00D4AA, #00A882);
+  --gradient-rose: linear-gradient(135deg, #FF6B9D, #FF4577);
+  --gradient-amber: linear-gradient(135deg, #FFB547, #FF8C00);
+  --gradient-hero: linear-gradient(135deg, #0A0B1E 0%, #1a1040 50%, #0D1A3E 100%);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --shadow-purple: 0 8px 32px rgba(108, 99, 255, 0.25);
+  --shadow-teal: 0 8px 32px rgba(0, 212, 170, 0.2);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s ease;
+  --transition-spring: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+  --navbar-height: 70px;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  --bg-primary: #F4F6FF;
+  --bg-secondary: #FFFFFF;
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-card-hover: rgba(255, 255, 255, 1);
+  --bg-input: rgba(0, 0, 0, 0.04);
+  --bg-sidebar: #FFFFFF;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-focus: rgba(108, 99, 255, 0.5);
+  --text-primary: #0A0B1E;
+  --text-secondary: #555680;
+  --text-muted: #8B8DB0;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.15);
+}
